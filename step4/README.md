@@ -50,5 +50,5 @@ Each chart has a different scenario, different variables and visual channels, an
 | # | Chart | Department | Variables | Visual channels | Palette | Answer |
 |---|---|---|---|---|---|---|
 | 1 | Descriptive statistics | Logistics | 5 durations in days | bar height, color hue (statistic) | `Set2` | Carrier transit is 72% of the delivery time; all steps are right-skewed |
-| 2 | Scatterplot matrix | Sales / Logistics | price, freight, weight, volume, same state | x/y position, color hue (route) | `Dark2` | Freight rises with weight and size; same-state shipping is cheaper (R$ 12.01 vs 18.30) |
-| 3 | Heatmap | Marketing and Seller Acquisition | seller region, customer region | color intensity, text | `YlOrRd` | Southeast sellers send 79% to 86% of every region's orders; the North has no sellers |
+| 2 | Scatterplot matrix | Logistics and Fulfillment, with Sales | price, freight, weight, volume, same state | x/y position, color hue (route) | `Dark2` | Freight rises with weight and size; same-state shipping is cheaper (R$ 12.01 vs 18.30) |
+| 3 | Heatmap | Logistics and Fulfillment | seller region, customer region | color intensity, text | `YlOrRd` | Southeast sellers send 79% to 86% of every region's orders; the North has no sellers |

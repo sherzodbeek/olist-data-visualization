@@ -218,3 +218,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+defense
+
+# Practice copies of the notebooks write here, never over the real outputs
+practice/
+
+# Word lock files (created while a .docx is open)
+~$*

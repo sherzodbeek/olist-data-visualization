@@ -46,7 +46,7 @@ cd step3
 | 3 | Box plot | Logistics | Which regions wait longest? | Southeast 8.9 days (median), Northeast and North almost 16 |
 | 4 | Violin | Finance | Are bigger orders paid in more installments? | Median R$ 66 when paid at once, R$ 217 with 7 to 12 installments |
 | 5 | Dot plot | Logistics | Where is shipping most expensive? | São Paulo R$ 16.29 per order, Ceará R$ 31.36 |
-| 6 | Strip plot | Sales / Marketing | When do customers order? | 08:00 to midnight; busiest on Tuesday and Wednesday |
+| 6 | Strip plot | Sales and Marketplace Operations | When do customers order? | 08:00 to midnight; busiest on Tuesday and Wednesday |
 | 7 | Swarm plot | Customer Experience | Do late deliveries get low scores? | Late orders average 2.26 stars, on-time orders 4.35 |
 | 8 | Bar chart | Sales | How did orders change over time? | About 11 orders per month in 2017, about 20 in 2018; Black Friday peak |
 | 9 | Log bar chart | Sales | Where do customers live? | São Paulo 41% of orders; 7 states have only 1 or 2 |
